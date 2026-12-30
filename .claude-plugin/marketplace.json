@@ -1,0 +1,19 @@
+{
+  "name": "vladsh",
+  "description": "Claude Code plugins by vladsh",
+  "owner": { "name": "vladsh" },
+  "plugins": [
+    {
+      "name": "fillmein",
+      "source": { "source": "url", "url": "https://github.com/vladsh/fillmein.git" },
+      "description": "Come back to a project and see what changed, what to test yourself and what needs your decision.",
+      "homepage": "https://github.com/vladsh/fillmein"
+    },
+    {
+      "name": "pillbox",
+      "source": { "source": "url", "url": "https://github.com/vladsh/claude-pillbox.git" },
+      "description": "One line above the prompt: the skills used in this session, and a progress bar for the running helpers.",
+      "homepage": "https://github.com/vladsh/claude-pillbox"
+    }
+  ]
+}
