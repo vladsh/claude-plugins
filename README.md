@@ -5,7 +5,7 @@ My plugins for [Claude Code](https://claude.com/claude-code), in one marketplace
 | Plugin | What it does |
 |---|---|
 | [Fill Me In](https://github.com/vladsh/fillmein) | Come back to a project and see what changed, what to test yourself and what needs your decision. |
-| [Pillbox](https://github.com/vladsh/claude-pillbox) | One line above the prompt: the skills used in this session, and a progress bar for the running helpers. |
+| [Pillbox](https://github.com/vladsh/claude-pillbox) | One line above the prompt: the skills used in this session, and a progress bar for the helpers or Claude's own steps. |
 
 ## Install
 

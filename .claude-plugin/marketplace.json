@@ -12,7 +12,7 @@
     {
       "name": "pillbox",
       "source": { "source": "url", "url": "https://github.com/vladsh/claude-pillbox.git" },
-      "description": "One line above the prompt: the skills used in this session, and a progress bar for the running helpers.",
+      "description": "One line above the prompt: the skills used in this session, and a progress bar for the helpers or Claude's own steps.",
       "homepage": "https://github.com/vladsh/claude-pillbox"
     }
   ]
